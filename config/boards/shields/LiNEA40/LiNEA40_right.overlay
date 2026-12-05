@@ -30,7 +30,7 @@
 
         /* 後段の zip_scroll_scaler の引数と合わせる */
         scale     = <1>;
-        scale-div = <26>;
+        scale-div = <23>;
 
     };
     
@@ -42,7 +42,7 @@
         axis      = <2>;          /* X軸のみ（横） */
         layer     = <1>;          /* レイヤー1 */
         scale     = <1>;
-        scale-div = <26>;
+        scale-div = <23>;
     };
 };
 
@@ -122,7 +122,7 @@
         &zip_y_scaler (-1) 1
         &zip_xy_to_scroll_mapper
         &scroll_inertia_v
-        &zip_scroll_scaler 1 26
+        &zip_scroll_scaler 1 23
     >;
     };
     scroller_h {
@@ -130,7 +130,7 @@
         input-processors = <
             &zip_xy_to_scroll_mapper
             &scroll_inertia_h
-            &zip_scroll_scaler 1 26
+            &zip_scroll_scaler 1 23
         >;
     };
 };
