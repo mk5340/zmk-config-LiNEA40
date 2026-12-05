@@ -30,7 +30,7 @@
 
         /* 後段の zip_scroll_scaler の引数と合わせる */
         scale     = <1>;
-        scale-div = <23>;
+        scale-div = <20>;
 
     };
     
@@ -42,7 +42,7 @@
         axis      = <2>;          /* X軸のみ（横） */
         layer     = <1>;          /* レイヤー1 */
         scale     = <1>;
-        scale-div = <23>;
+        scale-div = <20>;
     };
 };
 
@@ -106,7 +106,7 @@
     track-remainders;             // Accumulate fractional movements
     min-factor = <300>;          // 0.3x at very slow speeds
     max-factor = <3000>;         // 3.0x at fast speeds
-    speed-threshold = <800>;     // 1200 counts/sec for 1x
+    speed-threshold = <600>;     // 1200 counts/sec for 1x 800から変更
     speed-max = <6000>;          // 6000 counts/sec for max accel
     acceleration-exponent = <2>;  // Quadratic acceleration curve
 };
@@ -122,7 +122,7 @@
         &zip_y_scaler (-1) 1
         &zip_xy_to_scroll_mapper
         &scroll_inertia_v
-        &zip_scroll_scaler 1 23
+        &zip_scroll_scaler 1 20
     >;
     };
     scroller_h {
@@ -130,7 +130,7 @@
         input-processors = <
             &zip_xy_to_scroll_mapper
             &scroll_inertia_h
-            &zip_scroll_scaler 1 23
+            &zip_scroll_scaler 1 20
         >;
     };
 };
